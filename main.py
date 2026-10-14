@@ -1,5 +1,5 @@
-'''**Echipa**: 31-E1  
-**Studenti**: IOSA ROXANA-ELENA, VARGA ELORA  
+'''
+**Student**: VARGA ELORA  
 **Tema proiect**: D7-T2 | Detectia anomaliilor
 '''
 #TODO1 : bibliotecile necesare si incarcarea datelor
@@ -59,7 +59,7 @@ print(classification_report(Y_true,Y_pred,target_names=['Normal(0)','Anomalie(1)
 4.Numpy : https://numpy.org/doc/
 5.https://medium.com/@corymaklin/isolation-forest-799fceacdda4
 6.https://www.kaggle.com/code
-Mentionam ca in cadrul acestui proiect am folosit si generative AI pentru a ne ajuta mai bine la intelegerea conceptelor in urmatoarele secvente de cod :
+Mentionez ca in cadrul acestui proiect am folosit si generative AI pentru a ma ajuta mai bine la intelegerea conceptelor in urmatoarele secvente de cod :
 -la completarea valorilor lipsa din coloana smoking_status pentru a nu sterge linii din setul de date. 
 Solutie sugerata : sintaxa df.mode()[0] .
 -la maparea predictiilor - stim ca Isolation Forest returneaza -1 pentru anomalii si 1 pentru normal iar pentru matricea de confuzie avem nevoie de valori binare 0 si 1 . 
